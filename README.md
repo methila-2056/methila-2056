@@ -32,7 +32,7 @@ Cybersecurity-focused professional with a foundation in **network security, secu
 - 🛠️ I also ship **production software** — full-stack and backend engineering experience across Java, Python, TypeScript, and PostgreSQL.
 - 🧠 Strong foundation in **computer networks, operating systems, DBMS, and data structures**.
 - ⚡ Interests: blue team / SOC operations, threat detection engineering, DFIR, and security automation.
-- 📫 Reach me at **[methilashiv@gmail.com](mailto:methilashiv@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/methila2005)** · **+91 6374155676**
+- 📫 Reach me at **[methilashiv@gmail.com](mailto:methilashiv@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/methila2005)** ·
 
 ---
 
