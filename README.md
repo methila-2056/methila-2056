@@ -124,7 +124,7 @@ Cybersecurity-focused professional with a foundation in **network security, secu
 
 ## 🛡️ Featured Security Projects
 
-### 🧬 Ransomware Detection &amp; Real-Time File Encryption Alert System — *Jul–Nov 2026*
+### 🧬 Ransomware Detection &amp; Real-Time File Encryption Alert System — *Jul–Dec 2026*
 > Adaptive Server-Side Ransomware Detection (**ASSRD**) framework
 
 - Built a **server-side, agentless** detection framework using **Fluent Bit + InfluxDB** for quasi-real-time file-operation monitoring — catching suspicious file creation, renaming, deletion, and encryption patterns without client-side instrumentation.
