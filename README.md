@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/methila2005"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:methilashiv@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="tel:+916374155676"><img alt="Phone" src="https://img.shields.io/badge/+91_63741_55676-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
+  <a img alt="Phone" src="https://img.shields.io/badge/+91_63741_55676-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
   <a href="https://github.com/methila-2056"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
 
