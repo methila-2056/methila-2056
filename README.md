@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/methila2005"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:methilashiv@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a img alt="Phone" src="https://img.shields.io/badge/+91_63741_55676-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
+  <a href="https://methila-2056.github.io/Security_Analyst_Portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Security_Analyst-2EA043?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
   <a href="https://github.com/methila-2056"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
 
@@ -32,7 +32,8 @@ Cybersecurity-focused professional with a foundation in **network security, secu
 - 🛠️ I also ship **production software** — full-stack and backend engineering experience across Java, Python, TypeScript, and PostgreSQL.
 - 🧠 Strong foundation in **computer networks, operating systems, DBMS, and data structures**.
 - ⚡ Interests: blue team / SOC operations, threat detection engineering, DFIR, and security automation.
-- 📫 Reach me at **[methilashiv@gmail.com](mailto:methilashiv@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/methila2005)** ·
+- 🌐 Portfolio: **[methila-2056.github.io/Security_Analyst_Portfolio](https://methila-2056.github.io/Security_Analyst_Portfolio/)**
+- 📫 Reach me at **[methilashiv@gmail.com](mailto:methilashiv@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/methila2005)**
 
 ---
 
